@@ -13,8 +13,8 @@
 
 <p align="center">
   <a href="https://agentlify.co">Website</a> &middot;
-  <a href="https://docs.agentlify.co">Docs</a> &middot;
-  <a href="https://agentlify.app">Dashboard</a> &middot;
+  <a href="https://agentlify.co/docs">Docs</a> &middot;
+  <a href="https://agentlify.co/dashboard">Dashboard</a> &middot;
   <a href="https://www.npmjs.com/package/agentlify-js">npm</a>
 </p>
 
