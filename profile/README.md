@@ -152,15 +152,15 @@ const agentResponse = await client.agents.run({
 
 ```
 ┌─────────────────┐     ┌──────────────────────────────────┐     ┌─────────────────┐
-│                 │     │          Agentlify               │     │   AI Providers   │
+│                 │     │          Agentlify               │     │   AI Providers  │
 │   Your App      │     │                                  │     │                 │
 │                 │     │  ┌────────────┐  ┌────────────┐  │     │  OpenAI         │
-│  agentlify-js ──┼─────┼──│  Router    │──│  Agent     │──┼─────┼──Anthropic      │
+│  agentlify-js   │─────┼──│  Router    │──│  Agent     │──┼─────│  Anthropic      │
 │                 │     │  │  Engine    │  │  Runtime   │  │     │  Google         │
 │                 │     │  └────────────┘  └────────────┘  │     │  Meta           │
 └─────────────────┘     │       │               │          │     │  100+ more      │
                         │  ┌────┴───────────────┴───────┐  │     └─────────────────┘
-                        │  │  Analytics · Skills · Runs  │  │
+                        │  │  Analytics · Skills · Runs │  │
                         │  └────────────────────────────┘  │
                         └──────────────────────────────────┘
 ```
